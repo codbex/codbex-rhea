@@ -204,6 +204,21 @@
             <groupId>org.eclipse.dirigible</groupId>
             <artifactId>dirigible-components-engine-issues</artifactId>
         </dependency>
+        <!--
+            Pages: server-side rendered pages (PageHandler components and *.ssr.html templates) under
+            /public/pages and /services/pages, with sitemap.xml and robots.txt. Without it a project's
+            pages are published but nothing serves them.
+        -->
+        <dependency>
+            <groupId>org.eclipse.dirigible</groupId>
+            <artifactId>dirigible-components-engine-pages</artifactId>
+            <exclusions>
+                <exclusion>
+                    <groupId>org.eclipse.dirigible</groupId>
+                    <artifactId>dirigible-components-api-modules-javascript</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
 
         <!-- UI Frontend -->
         <dependency>
